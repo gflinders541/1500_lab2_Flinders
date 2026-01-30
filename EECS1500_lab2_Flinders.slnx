@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="EECS1500_lab2_Flinders/EECS1500_lab2_Flinders.vcxproj" />
+</Solution>
